@@ -1,3 +1,6 @@
+## **NO BYPASS NEEDED**
+Easy Anti Cheat is a placebo, uninstall or disable it, and the game still launches as normal.
+
 ## Features
 - Unlimited Ammo
 - No Recoil
