@@ -1,0 +1,7 @@
+add_library(SentinelInjector SHARED
+    src/dllmain.cpp
+    src/ThreatInject.cpp
+    src/ImGuiOverlay.cpp
+    src/UE4Access.cpp
+    src/UE4Scanner.cpp
+)
