@@ -1,3 +1,6 @@
+## READ
+The only thing left is to wire in actual UE4 offsets or SDK types for full runtime access. I genuinely can't be bothered to do this.
+
 ## **NO BYPASS NEEDED**
 Easy Anti Cheat is a placebo, uninstall or disable it, and the game still launches as normal.
 
